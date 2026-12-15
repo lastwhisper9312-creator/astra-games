@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRON DOME: AFTERSHOCK — Playable 3D Destruction Sandbox</title>
+<meta name="description" content="Built with GPT-6.3 Astra & Three.js. Zero external assets, 60fps in your browser. Saturation missile waves, CIWS tracers, hypersonic POV cam & real-time skyscraper collapse.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IRON DOME: AFTERSHOCK — Playable 3D Destruction Sandbox">
+<meta property="og:description" content="Built with GPT-6.3 Astra & Three.js. Zero external textures or audio files. Defend the harbor or unleash hypersonic strikes right in your browser.">
+<meta property="og:url" content="https://lastwhisper9312-creator.github.io/astra-games/aftershock/">
+<meta property="og:image" content="https://lastwhisper9312-creator.github.io/astra-games/aftershock/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@lastwhisperhc">
+<meta name="twitter:title" content="IRON DOME: AFTERSHOCK — Playable 3D Destruction Sandbox">
+<meta name="twitter:description" content="Built with GPT-6.3 Astra & Three.js. Zero external assets, 60fps in browser. Play instantly.">
+<meta name="twitter:image" content="https://lastwhisper9312-creator.github.io/astra-games/aftershock/og-cover.jpg">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/three/build/three.module.js",
+    "three/addons/": "../vendor/three/examples/jsm/"
+  }
+}
+</script></head><body>
+<canvas id="world"></canvas><main id="overlay">
+<div id="brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 23a17 17 0 0 1 34 0M3 27h34M10 32h20M16 37h8M9 22l11-10 11 10-11-4z"/></svg><div>AEGIS <b>//</b> 07<small>HARBOR DEFENSE</small></div></div>
+<section id="landing"><div class="kicker">MISSILE DEFENSE // CITY DESTRUCTION</div><h1>IRON DOME</h1><h2>AFTERSHOCK</h2>
+<div class="actions"><button id="start"><i>▶</i> PLAY <span>START</span></button><button id="demo"><i>▷</i> 45s CINEMATIC <span>DEMO</span></button></div></section>
+<div id="foot">SECTOR 07 <b>+</b> PACIFIC BAY <em></em> RIGHT-DRAG ORBIT / SCROLL ZOOM · BY @LASTWHISPERHC</div>
+<aside><div id="stats"></div><button id="sound" aria-label="Mute"></button><button data-key="v">REC V</button><button data-key="h">CLEAN H</button><button data-key="r">RESET R</button></aside>
+<div id="radar"><canvas width="150" height="150"></canvas><small>TACTICAL / 07</small></div>
+<nav><div><button data-key="1">AIR DEFENSE</button><button data-key="2">STRIKE</button></div><div id="types"><button data-key="3">HYPERSONIC</button><button data-key="4">BUNKER BUSTER</button><button data-key="5">CLUSTER</button></div><div><button data-key="m">POV CAM M</button><button data-key=" ">SALVO SPACE</button><button data-key="t">SLOW-MO T</button><button data-key="d">DEMO D</button></div></nav>
+<output></output></main>
+<script type="module" src="src/main.js"></script></body></html>
